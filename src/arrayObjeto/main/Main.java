@@ -19,7 +19,7 @@ public class Main {
         realMadrid.addJogador(j4, j5, j6);
 
         barcelona.jogadoresTime();
-        System.out.println("!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
+        System.out.println("!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
         realMadrid.jogadoresTime();
     }
 }
