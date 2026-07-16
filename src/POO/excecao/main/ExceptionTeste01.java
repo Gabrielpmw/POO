@@ -1,0 +1,23 @@
+package POO.excecao.main;
+
+import java.io.File;
+import java.io.IOException;
+
+public class ExceptionTeste01 {
+    public static void main(String[] args) {
+        criarArquivo();
+    }
+
+    public static void criarArquivo(){
+        File file = new File("arquivos\\teste.txt");
+
+        try{
+            boolean isCriado = file.createNewFile();
+            System.out.println("Arquivo criado: " + isCriado);
+        }catch (IOException e){
+            e.printStackTrace();
+        }catch (Exception e){
+            e.printStackTrace();
+        }
+    }
+}
