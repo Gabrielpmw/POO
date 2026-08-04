@@ -21,7 +21,7 @@ public class Manga implements Comparable<Manga>{
         return "Manga{" +
                 "id = " + id +
                 ", nome = '" + nome + '\'' +
-                ", preco = " + preco +
+                ", preço = " + preco +
                 '}';
     }
 
@@ -43,13 +43,9 @@ public class Manga implements Comparable<Manga>{
         // se this == o, retorna 0
         // positivo se this > o
 
-//        if (this.id < o.getId()){
-//            return -1;
-//        } else if (this.id.equals(o.getId())) {
-//            return 0;
-//        }else {
-//            return 1;
-//        }
+//        if (this.id < o.id) return -1;
+//        else if (this.id == id) return 0;
+//        else return 1;
 
         return this.id.compareTo(o.getId());
     }

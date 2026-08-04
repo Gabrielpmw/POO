@@ -5,6 +5,7 @@ public class Pessoa {
     private int idade;
     private char sexo;
     private String cpf;
+
     public Pessoa(String nome, int idade, char sexo, String cpf) {
         this.nome = nome;
         this.idade = idade;

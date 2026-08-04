@@ -28,5 +28,7 @@ public class SortMain {
 
         Collections.sort(mangas, new MangaByIdComparator());
         System.out.println(mangas);
+
+
     }
 }
