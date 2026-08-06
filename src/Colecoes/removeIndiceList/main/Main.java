@@ -15,7 +15,7 @@ public class Main {
         mangas.add(new Manga("Bleach", 32.5, 0));
 
 
-        // Irá causa error
+        // Irá causa error v
 //        for (Manga manga : mangas){
 //            if (manga.getQuantidade() == 0){
 //                mangas.remove(manga);
