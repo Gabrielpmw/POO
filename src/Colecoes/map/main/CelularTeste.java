@@ -29,7 +29,7 @@ public class CelularTeste {
 
 //        System.out.println("Digite um serial de celular para buscar suas informações: ");
 //        Celular celular = estoqueCelular.get(scanner.nextLine());
-//
+//q
 //        System.out.println("Era esse o celular? ");
 //        System.out.println(celular);
 

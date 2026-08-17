@@ -1,12 +1,11 @@
 package Colecoes.map.main;
 
-import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class Main {
     public static void main(String[] args) {
-        Map<String, String> map = new LinkedHashMap<>();
+        Map<String, String> map = new LinkedHashMap<>(); // ou HashMap
         map.put("teklado", "teclado");
         map.put("mouze", "mouse");
         map.put("vc", "você");
